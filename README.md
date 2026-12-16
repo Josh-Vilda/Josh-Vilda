@@ -1,5 +1,5 @@
 # 💫 About Me:
-Currently working on a daily Wordle game based on One Piece<br>3rd Year SOEN Student @ Concordia University<br>Best Quebec Team at Canadian Engineering Competition in Programming 2025 and 2026<br>President of Concordia Engineering Games 2025-2026<br>
+Currently working on a daily Wordle game based on One Piece<br>4th Year SOEN Student @ Concordia University<br>Best Quebec Team at Canadian Engineering Competition in Programming 2025 and 2026<br>President of Concordia Engineering Games 2025-2026<br>
 
 
 ## 🌐 Socials:
